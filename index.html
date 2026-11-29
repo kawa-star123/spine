@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/chart.js@4.4.1/; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/chart.js@4.4.1/; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: https:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
 <title>SPINE | 雑誌からみえるわたしの人生</title>
@@ -217,17 +217,14 @@ dialog::backdrop{background:rgba(17,17,17,.78)}
 body.locked{overflow:hidden}
 html{scrollbar-gutter:stable}
 
-.ad{max-width:680px;margin:96px auto 48px;padding:0 24px}
+.ad{max-width:680px;margin:72px auto 0;padding:0 24px}
 .ad-card{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 8px;display:flex;flex-direction:column;gap:10px;text-align:left}
 .ad-tag{font-size:10px;letter-spacing:.28em;color:var(--gray);text-transform:uppercase}
-.ad-title{font-family:var(--serif);font-size:18px;letter-spacing:.08em;line-height:1.6;color:var(--black);text-decoration:none;transition:color .4s}
-.ad-title:hover{color:var(--accent)}
+.ad-card a{font-family:var(--serif);font-size:17px;letter-spacing:.08em;line-height:1.6;color:var(--black);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;transition:color .4s}
+.ad-card a:hover{color:var(--accent)}
+.ad-card img{width:1px;height:1px;border:0;display:block}
 .ad-note{font-size:12px;color:var(--gray);line-height:1.9;letter-spacing:.06em}
-.ad-cta{align-self:flex-start;margin-top:4px;font-size:11px;letter-spacing:.22em;border-bottom:1px solid var(--black);padding-bottom:3px;text-decoration:none;transition:color .4s,border-color .4s}
-.ad-cta:hover{color:var(--accent);border-color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:56px 24px 64px;text-align:center;font-size:11px;color:var(--gray);line-height:2.2}
-footer a{display:inline-block;margin-bottom:12px;letter-spacing:.2em}
-
 .prose{max-width:720px}
 .prose h2{font-size:21px;margin:56px 0 14px}
 .prose p,.prose li{font-size:14px;line-height:2.2}
@@ -376,15 +373,11 @@ footer a{display:inline-block;margin-bottom:12px;letter-spacing:.2em}
       <aside class="ad" aria-label="おすすめのご案内">
         <div class="ad-card">
           <span class="ad-tag">PR / Curated Shelf</span>
-          <a class="ad-title" href="" target="_blank" rel="noopener noreferrer sponsored">
-            雑誌のページをめくる時間を、もう少し日常の近くに。
-          </a>
+          <a href="https://rpx.a8.net/svt/ejp?a8mat=4BGXID+CAYIUQ+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eac8dc2.9a477d4e.0eac8dc3.0aa56a48%2Fa26113090305_4BGXID_CAYIUQ_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fbooks.rakuten.co.jp%252Fmagazine%252F%26m%3Dhttps%253A%252F%252Fbooks.rakuten.co.jp%252Fmagazine%252F" rel="nofollow">楽天ブックスで気になる雑誌の最新号・バックナンバーを探す</a>
+          <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGXID+CAYIUQ+2HOM+BW8O1" alt="">
           <p class="ad-note">
             気になる一冊をバックナンバーや読み放題でじっくり味わうための案内です。
           </p>
-          <a class="ad-cta" href="" target="_blank" rel="noopener noreferrer sponsored">
-            詳細を見る
-          </a>
         </div>
       </aside>
     </div>
@@ -404,7 +397,7 @@ footer a{display:inline-block;margin-bottom:12px;letter-spacing:.2em}
       </ul>
       <p>また、サイトを配置するサーバー事業者がアクセスログを記録する場合があります。</p>
       <h2>3. 免責事項と権利</h2>
-      <p>診断結果とチャートの数値は当サイト独自の編集上の解釈であり、各雑誌や出版社による評価ではありません。当サイトは掲載誌の出版社と提携関係にありません。誌名および商標の権利は各権利者に帰属します。表示している表紙は当サイト独自のデザインで、実際の雑誌の表紙ではありません。また、当サイトはアフィリエイトプログラムを利用しており、リンク先の商品・サービスの利用や購入等により紹介料を受け取る場合があります。</p>
+      <p>診断結果とチャートの数値は当サイト独自の編集上の解釈であり、各雑誌や出版社による評価ではありません。当サイトは掲載誌の出版社と提携関係にありません。誌名および商標の権利は各権利者に帰属します。表示している表紙は当サイト独自のデザインで、実際の雑誌の表紙ではありません。また、当サイトはアフィリエイトプログラム（A8.net・楽天アフィリエイト）を利用しており、リンク先の商品購入等により紹介料を受け取る場合があります。</p>
       <h2>4. 外部サイトへのリンク</h2>
       <p>各雑誌の公式サイトへのリンクは別のタブで開きます。移動先での情報の取り扱いは、各サイトの方針に従います。</p>
       <h2>5. 改定</h2>
