@@ -217,8 +217,14 @@ dialog::backdrop{background:rgba(17,17,17,.78)}
 body.locked{overflow:hidden}
 html{scrollbar-gutter:stable}
 
-.ad{max-width:728px;margin:80px auto;padding:0 24px}
-.ad-inner{min-height:90px;border:1px dashed #CFCCC5;display:flex;align-items:center;justify-content:center;color:var(--gray);font-size:10px;letter-spacing:.3em}
+.ad{max-width:680px;margin:96px auto 48px;padding:0 24px}
+.ad-card{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 8px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.ad-tag{font-size:10px;letter-spacing:.28em;color:var(--gray);text-transform:uppercase}
+.ad-title{font-family:var(--serif);font-size:18px;letter-spacing:.08em;line-height:1.6;color:var(--black);text-decoration:none;transition:color .4s}
+.ad-title:hover{color:var(--accent)}
+.ad-note{font-size:12px;color:var(--gray);line-height:1.9;letter-spacing:.06em}
+.ad-cta{align-self:flex-start;margin-top:4px;font-size:11px;letter-spacing:.22em;border-bottom:1px solid var(--black);padding-bottom:3px;text-decoration:none;transition:color .4s,border-color .4s}
+.ad-cta:hover{color:var(--accent);border-color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:56px 24px 64px;text-align:center;font-size:11px;color:var(--gray);line-height:2.2}
 footer a{display:inline-block;margin-bottom:12px;letter-spacing:.2em}
 
@@ -367,6 +373,20 @@ footer a{display:inline-block;margin-bottom:12px;letter-spacing:.2em}
       </div>
       <div class="filters" id="filters" role="group" aria-label="分類で絞り込む"></div>
       <div id="archive-groups"></div>
+      <aside class="ad" aria-label="おすすめのご案内">
+        <div class="ad-card">
+          <span class="ad-tag">PR / Curated Shelf</span>
+          <a class="ad-title" href="ここにASPで発行したURL" target="_blank" rel="noopener noreferrer sponsored">
+            雑誌のページをめくる時間を、もう少し日常の近くに。
+          </a>
+          <p class="ad-note">
+            気になる一冊をバックナンバーや読み放題でじっくり味わうための案内です。
+          </p>
+          <a class="ad-cta" href="ここにASPで発行したURL" target="_blank" rel="noopener noreferrer sponsored">
+            詳細を見る
+          </a>
+        </div>
+      </aside>
     </div>
   </div>
 
@@ -385,6 +405,7 @@ footer a{display:inline-block;margin-bottom:12px;letter-spacing:.2em}
       <p>また、サイトを配置するサーバー事業者がアクセスログを記録する場合があります。</p>
       <h2>3. 免責事項と権利</h2>
       <p>診断結果とチャートの数値は当サイト独自の編集上の解釈であり、各雑誌や出版社による評価ではありません。当サイトは掲載誌の出版社と提携関係にありません。誌名および商標の権利は各権利者に帰属します。表示している表紙は当サイト独自のデザインで、実際の雑誌の表紙ではありません。</p>
+      <p>当サイトはアフィリエイトプログラムを利用しており、リンク先の商品・サービスの利用や購入等により紹介料を受け取る場合があります。</p>
       <h2>4. 外部サイトへのリンク</h2>
       <p>各雑誌の公式サイトへのリンクは別のタブで開きます。移動先での情報の取り扱いは、各サイトの方針に従います。</p>
       <h2>5. 改定</h2>
